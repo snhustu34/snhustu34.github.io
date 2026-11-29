@@ -10,6 +10,8 @@ Throughout this course, I will use this portfolio to share my original projects,
 
 **CS 360 Weight Tracker:** An Android application for recording and managing weight entries.
 
+[Download the original and enhanced Weight Tracker source code (ZIP)](./CS499_Milestone_Two_Code.zip)
+
 ### Algorithms and Data Structures
 
 **CS 300 Course Planner:** A C++ program that uses a binary search tree to organize and search course information.
