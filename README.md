@@ -58,9 +58,13 @@ verify the main features, although they do not replace a complete automated test
 
 **CS 300 Course Planner:** A C++ program that uses a binary search tree to organize and search course information.
 
+[Download the original and enhanced Course Planner source code (ZIP)](./CS499_Milestone_Three_Code.zip)
+
 ### Databases
 
 **CS 340 Animal Rescue Dashboard:** A Python dashboard connected to MongoDB for filtering and displaying animal records.
+
+[Download the original and enhanced Animal Rescue Dashboard source code (ZIP)](./CS499_Milestone4_Submission.zip)
 
 ### Additional Portfolio Materials
 
