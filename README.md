@@ -88,7 +88,7 @@ I tested the program in Visual Studio with the original CSV first. It printed al
 
 ### Expanded testing
 
-Professor Sanford pointed out that eight courses only showed part of the picture. For the final portfolio, I expanded the comparison to include 100, 1,000, and 5,000 generated course IDs. The same IDs went into both versions in ascending, descending, and shuffled order. The checks looked up every inserted ID and verified the height and balance at each AVL node. The table shows tree height in levels.
+Professor Sanford pointed out that eight courses only showed part of the picture. For the final portfolio, I expanded the comparison to include 100, 1,000, and 5,000 generated course IDs. The same IDs went into both versions in ascending, descending, and shuffled order. The checks looked up every inserted ID and verified the height and balance at each AVL node. The table shows tree height in levels. The Course Planner ZIP also includes CompareTrees.cpp, Results.csv, and instructions for repeating the tests so others can verify my results.
 
 **Tree height in levels** · Each pair shows original tree height / AVL tree height.
 
